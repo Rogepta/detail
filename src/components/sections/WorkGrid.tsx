@@ -11,7 +11,7 @@ export function WorkGrid() {
         {/* CSS masonry via columns */}
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-4">
           {workExamples.map((item) => (
-            <div key={item.id} className="break-inside-avoid mb-4">
+            <div key={item.id} className={`break-inside-avoid mb-4${item.isBeforeAfter ? ' hidden sm:block' : ''}`}>
               <HudFrame tag={item.category}>
                 {item.isBeforeAfter ? (
                   <div className="aspect-4/3">

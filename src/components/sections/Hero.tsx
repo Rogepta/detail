@@ -45,7 +45,7 @@ export function Hero() {
             <HudFrame tag="CREW.04 / KRYTEX" scanLine ratio="3/4">
               <img
                 src="/images/team-krytex.webp"
-                alt="Команда DETAIL.AUTO с сертификатом партнёра KRYTEX"
+                alt="Команда Detail. Auto с сертификатом партнёра KRYTEX"
                 className="w-full h-full object-cover"
               />
             </HudFrame>

@@ -1,12 +1,12 @@
-import { Phone } from 'lucide-react';
-import { contacts } from '@/content/contacts';
+import { Phone } from 'lucide-react'
+import { contacts } from '@/content/contacts'
 
 const NAV_LINKS = [
-  { href: '#about',    label: 'О нас' },
-  { href: '#work',     label: 'Примеры работ' },
+  { href: '#about', label: 'О нас' },
+  { href: '#work', label: 'Примеры работ' },
   { href: '#services', label: 'Услуги' },
-  { href: '#contact',  label: 'Контакты' },
-] as const;
+  { href: '#contact', label: 'Контакты' },
+] as const
 
 export function Header() {
   return (
@@ -15,15 +15,14 @@ export function Header() {
       style={{ background: 'rgba(13,15,17,0.92)', backdropFilter: 'blur(6px)' }}
     >
       <div className="max-w-xl mx-auto px-8 flex items-center justify-between h-19">
-
         {/* Логотип */}
         <a
           href="#"
           className="flex flex-col leading-none gap-0.75 focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-4 rounded-sm"
-          aria-label="DETAIL.AUTO — главная"
+          aria-label="Detail. Auto — главная"
         >
           <span className="font-heading text-xl font-semibold tracking-[0.04em] text-text">
-            DETAIL.AUTO
+            Detail. Auto
           </span>
           <span className="font-mono text-[10px] tracking-[0.18em] text-mute">
             STUDIO&nbsp;·&nbsp;SAINT&nbsp;PETERSBURG
@@ -52,8 +51,7 @@ export function Header() {
           <Phone size={15} strokeWidth={1.6} aria-hidden="true" />
           <span className="hidden sm:inline">{contacts.phone}</span>
         </a>
-
       </div>
     </header>
-  );
+  )
 }
